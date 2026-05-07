@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "dashboard-mockup",
+      "description": "A 3D mockup of the BrokBuddy dashboard, showing a Kanban board and chat window.",
+      "imageUrl": "https://images.unsplash.com/photo-1592318054338-9074a4968e2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkYXNoYm9hcmQlMjB1aXxlbnwwfHx8fDE3NjMzNjIxNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard ui"
+    },
+    {
+      "id": "aditya-tiwari-avatar",
+      "description": "Avatar for Aditya Tiwari",
+      "imageUrl": "https://i.pravatar.cc/300?img=11",
+      "imageHint": "male portrait"
+    },
+    {
+      "id": "aaditya-jaiswal-avatar",
+      "description": "Avatar for Aaditya Jaiswal",
+      "imageUrl": "https://i.pravatar.cc/300?img=3",
+      "imageHint": "male portrait tech"
+    },
+    {
+      "id": "priyanshu-soni-avatar",
+      "description": "Avatar for Priyanshu Soni",
+      "imageUrl": "https://i.pravatar.cc/300?img=8",
+      "imageHint": "male portrait product"
+    },
+    {
+      "id": "ashish-nayak-avatar",
+      "description": "Avatar for Ashish Nayak",
+      "imageUrl": "https://i.pravatar.cc/300?img=59",
+      "imageHint": "male portrait data"
+    },
+    {
+      "id": "aniket-kumar-avatar",
+      "description": "Avatar for Aniket Kumar",
+      "imageUrl": "https://i.pravatar.cc/300?img=12",
+      "imageHint": "male portrait marketing"
+    },
+    {
+      "id": "ansh-kumar-avatar",
+      "description": "Avatar for Ansh Kumar",
+      "imageUrl": "https://i.pravatar.cc/300?img=15",
+      "imageHint": "male portrait success"
+    },
+    {
+      "id": "about-hero-background",
+      "description": "Abstract background for about page",
+      "imageUrl": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?q=80&w=1887&auto=format&fit=crop",
+      "imageHint": "abstract white"
+    }
+  ]
+}
